@@ -1,0 +1,45 @@
+:root{
+  --text: #222;
+  --accent: #0d6efd;
+  --card-shadow: 0 6px 20px rgba(16,24,40,.08);
+}
+body {
+    scroll-behavior: smooth;
+}
+.header-photo, .profile-pic {
+  width: 72px;
+  height: 72px;
+  border-radius: 12px;
+  object-fit: cover;
+  border: 2px solid rgba(0,0,0,.06);
+}
+
+.profile-pic {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  border: 4px solid var(--accent);
+  box-shadow: var(--card-shadow);
+}
+section {
+    padding-top: 80px;
+}
+.Langages span  {
+    font-weight: 500;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.progress {
+    height: 20px;
+    border-radius: 10px;
+}
+
+.progress-bar {
+  background: linear-gradient(90deg, var(--accent), #6ea8fe);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    transition: transform 0.3s;
+}
